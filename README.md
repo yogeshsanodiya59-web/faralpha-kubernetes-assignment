@@ -262,13 +262,17 @@ All tests below were executed against the live Minikube cluster:
 Add your terminal screenshots inside the `screenshots/` folder using the filenames below:
 
 ### Cluster Status (`pv, pvc, statefulsets, deployments, pods, svc, hpa`)
-![Cluster Status](screenshots/01-cluster-status.png)
+![Cluster Status](<img width="970" height="706" alt="image" src="https://github.com/user-attachments/assets/2d7a72d5-599f-4151-bb3a-d897c5b0781b" />
+screenshots/01-cluster-status.png)
 
 ### API Endpoints & MongoDB Authentication
-![API and MongoDB Auth](screenshots/02-api-and-auth.png)
+![API and MongoDB Auth]<img width="936" height="587" alt="image" src="https://github.com/user-attachments/assets/4095365a-bc66-4b55-9bd1-200fa9386940" />
+
 
 ### Data Persistence Across Pod Restart
-![Persistence Test](screenshots/03-persistence-test.png)
+![Persistence Test]<img width="1083" height="225" alt="image" src="https://github.com/user-attachments/assets/62ccc1aa-483e-42da-9df1-2eed0110ca05" />
+
 
 ### HPA Autoscaling Under Load (CPU > 70%, Replicas Scaling Up)
-![HPA Autoscaling](screenshots/04-hpa-autoscaling.png)
+![HPA Autoscaling]<img width="938" height="258" alt="image" src="https://github.com/user-attachments/assets/ce8c3a61-9b77-4561-a993-5b5fdc0cb684" />
+
