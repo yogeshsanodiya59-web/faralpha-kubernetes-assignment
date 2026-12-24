@@ -274,5 +274,6 @@ screenshots/01-cluster-status.png)
 
 
 ### HPA Autoscaling Under Load (CPU > 70%, Replicas Scaling Up)
-![HPA Autoscaling]<img width="938" height="258" alt="image" src="https://github.com/user-attachments/assets/ce8c3a61-9b77-4561-a993-5b5fdc0cb684" />
+![HPA Autoscaling 
+Originally the replicas were 2 , and during more traffic the replicas gets increased and wheen the traffic decreases the cpu efficeny also  gets stable and replicas also decreases ]<img width="938" height="258" alt="image" src="https://github.com/user-attachments/assets/ce8c3a61-9b77-4561-a993-5b5fdc0cb684" />
 
